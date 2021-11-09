@@ -1,1 +1,2 @@
-Welcome to the hive-query-tool wiki!
+Hi,
+<h1>enz0 was here</h1>
